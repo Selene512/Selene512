@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Weijia Chen 👋
 
-<!--
-**Selene512/Selene512** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## Research Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am interested in understanding how large language models (LLMs) work internally, and how that understanding can make them safer and more reliable.
+
+- **Mechanistic Interpretability**: studying how concepts and behaviours are represented in model activations.
+- **Activation Steering**: controlling model behaviour at inference time without retraining, and examining what else changes along the way.
+- **LLM Safety and Evaluation**: refusal behaviour, jailbreak robustness, over-refusal, and evaluations that can reveal hidden side effects.
+- **AI for Economics and Finance**: using tools from economics, such as choice under risk, to test whether LLM decisions are consistent and rational.
+
+## Education
+
+- **Postgraduate**, The University of Sydney
+- **Bachelor's**, Zhejiang University of Science and Technology
